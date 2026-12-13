@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/MainHub/MainHub.unity
+    guid: c361d90199719664dbaa6da31cd9ca48
+  - enabled: 1
     path: Assets/Game1_TangkapBuah/Scenes/MainGame.unity
     guid: 95ba274c81cb4154b85d1507720e473a
   m_configObjects: {}

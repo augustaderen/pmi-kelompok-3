@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
@@ -123,6 +124,13 @@ public class GameManager : MonoBehaviour
     public void RestartGame()
     {
         StartGame();
+    }
+
+    public void BackToHome()
+    {
+        PlayClickSound();
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("MainHub");
     }
 
     public void ShowMainMenu()
