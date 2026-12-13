@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/MainGame.unity
+    path: Assets/Game1_TangkapBuah/Scenes/MainGame.unity
     guid: 95ba274c81cb4154b85d1507720e473a
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
