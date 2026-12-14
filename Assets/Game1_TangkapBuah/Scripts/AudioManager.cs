@@ -1,5 +1,7 @@
-using UnityEngine;
+﻿using UnityEngine;
 
+namespace TangkapBuah
+{
 public class AudioManager : MonoBehaviour
 {
     public static AudioManager Instance { get; private set; }
@@ -63,5 +65,8 @@ public class AudioManager : MonoBehaviour
             sfxSource.PlayOneShot(clip);
         }
     }
+}
+
+
 }
 

@@ -1,8 +1,10 @@
-using TMPro;
+﻿using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
+namespace TangkapBuah
+{
 public class GameManager : MonoBehaviour
 {
     public enum GameState
@@ -235,5 +237,8 @@ public class GameManager : MonoBehaviour
             AudioManager.Instance.PlayClick();
         }
     }
+}
+
+
 }
 

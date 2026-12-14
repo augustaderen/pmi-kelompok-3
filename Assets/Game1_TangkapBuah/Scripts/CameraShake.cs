@@ -1,6 +1,8 @@
-using System.Collections;
+﻿using System.Collections;
 using UnityEngine;
 
+namespace TangkapBuah
+{
 public class CameraShake : MonoBehaviour
 {
     [SerializeField] private float defaultDuration = 0.15f;
@@ -43,5 +45,8 @@ public class CameraShake : MonoBehaviour
         transform.localPosition = originalPos;
         shakeCoroutine = null;
     }
+}
+
+
 }
 

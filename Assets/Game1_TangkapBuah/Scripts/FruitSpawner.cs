@@ -1,5 +1,7 @@
-using UnityEngine;
+﻿using UnityEngine;
 
+namespace TangkapBuah
+{
 public class FruitSpawner : MonoBehaviour
 {
     [Header("Fruit Prefabs")]
@@ -96,5 +98,8 @@ public class FruitSpawner : MonoBehaviour
             rb.angularVelocity = Random.Range(-90f, 90f);
         }
     }
+}
+
+
 }
 

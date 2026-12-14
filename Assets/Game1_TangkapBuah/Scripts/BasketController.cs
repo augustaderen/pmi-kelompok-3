@@ -1,6 +1,8 @@
-using System.Collections;
+﻿using System.Collections;
 using UnityEngine;
 
+namespace TangkapBuah
+{
 public class BasketController : MonoBehaviour
 {
     [Header("Movement")]
@@ -90,5 +92,8 @@ public class BasketController : MonoBehaviour
         transform.localScale = originalScale;
         bounceCoroutine = null;
     }
+}
+
+
 }
 

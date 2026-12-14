@@ -1,5 +1,7 @@
-using UnityEngine;
+﻿using UnityEngine;
 
+namespace TangkapBuah
+{
 public class GroundDestroyer : MonoBehaviour
 {
     private void OnTriggerEnter2D(Collider2D other)
@@ -9,5 +11,8 @@ public class GroundDestroyer : MonoBehaviour
             Destroy(other.gameObject);
         }
     }
+}
+
+
 }
 
