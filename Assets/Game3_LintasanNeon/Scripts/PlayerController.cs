@@ -8,6 +8,7 @@ namespace LintasanNeon
         public float laneDistance = 2.5f;      // Jarak antar jalur (Kiri: -2.5, Tengah: 0, Kanan: 2.5)
         public float laneSwitchSpeed = 10f;    // Kecepatan transisi pindah jalur
         public float jumpForce = 7f;           // Kekuatan lompatan
+        public float fallMultiplier = 2.5f;    // Mempercepat jatuh agar lompatan tidak melayang lama
 
         [Header("Referensi")]
         public GameManager gameManager;        // Hubungkan objek GameManager di Inspector
@@ -81,6 +82,15 @@ namespace LintasanNeon
             {
                 rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
                 isGrounded = false;
+            }
+        }
+
+        // Mempercepat gravitasi saat pemain mulai turun agar lompatan terasa responsif
+        void FixedUpdate()
+        {
+            if (rb.velocity.y < 0f)
+            {
+                rb.velocity += Vector3.up * Physics.gravity.y * (fallMultiplier - 1f) * Time.fixedDeltaTime;
             }
         }
 
